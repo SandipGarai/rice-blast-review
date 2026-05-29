@@ -1,0 +1,36 @@
+panel,statistic,value,n,derivation
+A,Spectral / CNN median,97.72,4,median of all Acc/mAP values for arch=Spectral / CNN
+A,Spectral / CNN range,94.75–98.7,4,min/max for arch=Spectral / CNN
+A,Transformer median,97.44,3,median of all Acc/mAP values for arch=Transformer
+A,Transformer range,81.7–99.04,3,min/max for arch=Transformer
+A,Epidemiological median,97.16,4,median of all Acc/mAP values for arch=Epidemiological
+A,Epidemiological range,92.15–97.94,4,min/max for arch=Epidemiological
+A,Spectral / ML median,96.82,1,median of all Acc/mAP values for arch=Spectral / ML
+A,Spectral / ML range,96.82–96.82,1,min/max for arch=Spectral / ML
+A,CNN – Classification median,96.16,32,median of all Acc/mAP values for arch=CNN – Classification
+A,CNN – Classification range,78.33–99.75,32,min/max for arch=CNN – Classification
+A,UAV / Remote Sensing median,95.9,3,median of all Acc/mAP values for arch=UAV / Remote Sensing
+A,UAV / Remote Sensing range,91.4–99.51,3,min/max for arch=UAV / Remote Sensing
+A,IoT / Edge median,93.25,3,median of all Acc/mAP values for arch=IoT / Edge
+A,IoT / Edge range,89.0–94.0,3,min/max for arch=IoT / Edge
+A,Remote Sensing median,93.2,2,median of all Acc/mAP values for arch=Remote Sensing
+A,Remote Sensing range,90.02–96.37,2,min/max for arch=Remote Sensing
+A,CNN – Detection median,90.0,11,median of all Acc/mAP values for arch=CNN – Detection
+A,CNN – Detection range,84.3–98.09,11,min/max for arch=CNN – Detection
+B,Lab median accuracy 2021,94.56,10,median of Lab Acc values for year=2021
+B,Lab median accuracy 2022,96.79,12,median of Lab Acc values for year=2022
+B,Lab median accuracy 2023,96.5,14,median of Lab Acc values for year=2023
+B,Lab median accuracy 2024,97.5,7,median of Lab Acc values for year=2024
+B,Lab median accuracy 2025,93.04,10,median of Lab Acc values for year=2025
+B,Lab median accuracy 2026,96.1,1,median of Lab Acc values for year=2026
+B,Field median accuracy 2021,98.09,1,median of Field Acc values for year=2021
+B,Field median accuracy 2022,93.62,2,median of Field Acc values for year=2022
+B,Field median accuracy 2023,94.26,2,median of Field Acc values for year=2023
+B,Field median accuracy 2024,95.9,3,median of Field Acc values for year=2024
+B,Field median accuracy 2025,91.4,1,median of Field Acc values for year=2025
+B,Lab overall median,96.05,54,median of all Lab accuracy values
+B,Field overall median,94.0,9,median of all Field accuracy values
+B,Lab trend slope (%/yr),-0.776,54,"linregress(year, Lab accuracy): r=-0.217, p=0.1151"
+C,Pearson r (log10 dataset vs accuracy),0.433,16,"scipy.stats.pearsonr(log10(dataset_size), accuracy)"
+C,Log-linear slope,3.004,16,per 10× increase in dataset size
+C,p-value (Pearson),0.0936,16,two-tailed p from pearsonr

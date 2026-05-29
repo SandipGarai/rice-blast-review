@@ -1,0 +1,9 @@
+Research Gap,Papers Found,Assessment
+Blockchain,0,Critical gap — 0 dedicated blockchain papers
+Federated Learning,0,Underexplored despite data-privacy needs in agri
+Digital Twin,0,Concept absent — no rice blast digital twin frameworks
+Temporal / epidemiological models,6,AI for disease spread forecasting underdeveloped
+Multi-task / Multi-disease,7,Most models detect one disease only
+Field deployment,8,Lab-to-field gap — few papers show real deployment
+Explainable AI,12,Growing but still minority — most models are black-box
+Farmer adoption / economics,52,Technology rarely evaluated from adoption angle
