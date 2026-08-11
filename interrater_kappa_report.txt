@@ -1,6 +1,6 @@
 
 Inter-Rater Reliability Report
-==============================
+============================================
 Second rater: V.P. Bhadana (ICAR-IIAB)
 Method: Independent full-text assessment of 30-record random subsample (seed=42)
         drawn from the 320 full-text assessed records.
@@ -10,7 +10,7 @@ N = 30 records matched
 Observed agreement (Po) = 0.9333 (93.3%)
 Expected agreement (Pe) = 0.5178
 Cohen's κ               = 0.8618
-95% CI                  = (0.677, 1.047)
+95% CI                  = (0.677, 1.000)
 Interpretation          = Almost perfect (Landis & Koch, 1977)
 
 Confusion matrix:

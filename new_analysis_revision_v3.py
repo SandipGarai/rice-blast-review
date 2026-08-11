@@ -467,8 +467,9 @@ kappa = (po - pe) / (1 - pe)
 
 # 95% CI (Fleiss standard error)
 se = np.sqrt(po * (1 - po) / (n * (1 - pe) ** 2))
-ci_low = kappa - 1.96 * se
-ci_high = kappa + 1.96 * se
+# 95% CI using normal approximation
+ci_low = max(-1.0, kappa - 1.96 * se)
+ci_high = min(1.0, kappa + 1.96 * se)
 
 if kappa < 0.20:
     interp = "Slight"
