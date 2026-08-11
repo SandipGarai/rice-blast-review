@@ -1,0 +1,22 @@
+Gap Term Provenance
+=============================================
+Assesses whether zero counts in the included literature could reflect a screening artifact.
+
+
+BLOCKCHAIN:
+  Raw 2,056: 0 records
+  Post-dedup 1,578: 0 records
+  Screened-pass 320: 0 records
+  -> No records containing the predefined terminology were identified at the raw retrieval stage.
+
+DIGITAL TWIN:
+  Raw 2,056: 0 records
+  Post-dedup 1,578: 0 records
+  Screened-pass 320: 0 records
+  -> No records containing the predefined terminology were identified at the raw retrieval stage.
+
+FEDERATED LEARNING:
+  Raw 2,056: 0 records
+  Post-dedup 1,578: 0 records
+  Screened-pass 320: 0 records
+  -> No records containing the predefined terminology were identified at the raw retrieval stage.

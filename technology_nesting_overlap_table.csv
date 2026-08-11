@@ -1,0 +1,18 @@
+Technology Category,n Studies,% of 109,Note
+AI / ML / DL (broad),86,79%,Non-exclusive umbrella; any AI/ML/DL method
+CNN / Image Classification,44,40%,Nested under AI/ML/DL; image classification only
+"Object Detection (YOLO, R-CNN)",18,17%,Nested under CNN/Image; simultaneous localisation + classification
+Vision Transformer / Hybrid,3,3%,"Nested under CNN/Image; ViT, DETR, ResViT-Rice"
+Epidemiological ML,8,7%,Stand-alone category; weather/agrometeorological inputs
+Semantic Segmentation,3,3%,Nested under CNN/Image; pixel-level segmentation
+GAN / Data Augmentation,11,10%,Augmentation tool; always co-occurs with CNN/Image
+Explainable AI (XAI),7,6%,Cross-cutting; can appear with any CNN/Image subcategory
+Remote Sensing (broad),19,17%,Non-exclusive umbrella; any spectral/aerial sensing
+Hyperspectral / Spectroscopic,13,12%,Nested under Remote Sensing; ground or UAV hyperspectral
+"Satellite (Sentinel-2, Landsat)",2,2%,Nested under Remote Sensing; Sentinel-2 / Landsat platforms
+Seed-level NIR/Raman,4,4%,Nested under Remote Sensing; NIR or Raman spectrometry
+UAV / Aerial Platform,11,10%,Stand-alone platform; may overlap with Remote Sensing
+IoT / Smart Agriculture,12,11%,Stand-alone; edge/cloud/fog integration
+Blockchain,0,0%,"Critical gap: zero studies in 2,056 raw records"
+Digital Twin,0,0%,"Critical gap: zero studies in 2,056 raw records"
+Federated Learning,0,0%,"Critical gap: zero studies in 2,056 raw records"

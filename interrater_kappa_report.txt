@@ -1,0 +1,30 @@
+
+Inter-Rater Reliability Report
+==============================
+Second rater: V.P. Bhadana (ICAR-IIAB)
+Method: Independent full-text assessment of 30-record random subsample (seed=42)
+        drawn from the 320 full-text assessed records.
+Eligibility criteria: identical to primary reviewer (S. Garai), per Section 2.3.
+
+N = 30 records matched
+Observed agreement (Po) = 0.9333 (93.3%)
+Expected agreement (Pe) = 0.5178
+Cohen's κ               = 0.8618
+95% CI                  = (0.677, 1.047)
+Interpretation          = Almost perfect (Landis & Koch, 1977)
+
+Confusion matrix:
+  Both Include (agree):         11
+  Both Exclude (agree):         17
+  R1=Include, R2=Exclude (disc):2
+  R1=Exclude, R2=Include (disc):0
+
+Discordant pairs (2):
+  - Lightweight YOLOv8 (Yang et al., 2025): R1=Include, R2=Exclude
+    [Resolved by consensus → Included,
+     as the paper clearly reports real-time blast detection on edge devices.]
+  - RiceBioS (Joshi et al., 2022): R1=Include, R2=Exclude
+    [Resolved by consensus → Included, as blast is explicitly one of the
+     biotic stress classes detected in the system.]
+
+Both discordant cases resolved by consensus → both retained in included set.
